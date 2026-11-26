@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ibrohim.supermariomini'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.ibrohim.supermariomini'
+        minSdk 23
+        targetSdk 36
+        versionCode 3
+        versionName '1.2'
+    }
+}

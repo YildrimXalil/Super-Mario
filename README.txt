@@ -1,0 +1,1 @@
+Keyin yuboriladigan o'yin rasmlari shu resurslar bilan biriktiriladi. Hozirgi fon app/src/main/assets/level_meadow.png faylida; qahramon va buyumlar kodda chiziladi, rasmlar kelgach ular ham rasm resurslariga o'tkaziladi. Tavsiya: PNG yoki WebP, fon uchun keng 16:9 rasm.

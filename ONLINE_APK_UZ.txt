@@ -1,0 +1,44 @@
+SUPER MARIO MINI — WINDOWS 7'DAN ONLAYN APK YASASH
+
+Bu yo'riqnoma APK'ni Windows 7 kompyuterida yig'maydi. GitHub serveri loyihani internet orqali yig'adi; siz brauzerdan tayyor APK'ni yuklab olasiz. Android Studio o'rnatish shart emas.
+
+KERAK BO'LADI
+- GitHub hisobi.
+- Internetga ulangan brauzer.
+- Ushbu ZIP ichidagi SuperMarioMiniAndroid papkasi.
+
+1. LOYIHANI OCHING
+SuperMarioMiniAndroid_Enhanced_v4.zip faylini 7-Zip yoki WinRAR bilan alohida joyga oching. Ichidagi SuperMarioMiniAndroid papkasiga kiring. Shu papkada app, .github, build.gradle, settings.gradle va gradle.properties ko'rinishi kerak.
+
+2. GITHUB'DA MAXFIY REPOZITORIY YARATING
+- github.com saytiga kiring va hisobingizga kiring.
+- New repository tugmasini bosing.
+- Repository name maydoniga SuperMarioMiniAndroid deb yozing.
+- Private ni tanlang, so'ng Create repository ni bosing.
+- Loyihadagi musiqa va rasmlar repozitoriyda saqlanadi. Ularni boshqalarga ochmaslik uchun Public tanlamang.
+
+3. LOYIHA FAYLLARINI YUKLANG
+Repo sahifasida Add file > Upload files ni bosing. Ochilgan oynaga SuperMarioMiniAndroid papkasi ICHIDAGI barcha fayl va papkalarni (app va .github bilan birga) sudrab olib boring. Papkaning o'zini emas, ichidagi tarkibini yuklang, shunda build.gradle repozitoriy ildizida turadi. Fayllar ro'yxatida .github/workflows/android-apk.yml borligini tekshiring. Pastdagi Commit changes tugmasini bosing.
+
+Eslatma: ZIP'ni GitHub'ga oddiy fayl qilib yuklamang. Avval ochib, uning ichidagi loyiha fayllarini repozitoriyga joylang. Fayl/papka sudrab yuklash ishlamasa, GitHub Desktop yoki Git o'rnatilgan boshqa kompyuterdan repo'ga fayllarni push qilish mumkin. Windows 7 uchun yangi Git versiyalari mos kelmasligi mumkin.
+
+4. APK BUILD'NI BOSHLATING
+- Repozitoriyda Actions sahifasini oching.
+- Chap tomondagi Build Android APK workflow'ni tanlang.
+- Run workflow tugmasini, so'ng yashil Run workflow tugmasini bosing.
+- Build tugashini kuting. Birinchi marta Android SDK va Gradle yuklangani uchun bir necha daqiqa ketishi mumkin.
+
+5. APK'NI YUKLAB OLING
+- Actions sahifasida yangi ishga tushgan build'ni bosing.
+- Yashil belgi chiqqach, sahifaning pastidagi Artifacts bo'limidan SuperMarioMini-debug-APK ni bosing.
+- Yuklangan ZIP'ni oching. Ichidan app-debug.apk chiqadi.
+- APK'ni telefoningizga o'tkazib o'rnating. Telefon noma'lum manbadan o'rnatishni tasdiqlashni so'rashi mumkin.
+
+BUILD XATO BERSA
+Actions ichidagi qizil build natijasini bosing va xato yozilgan qismning ekran rasmini oling. SDK yuklanmagan yoki fayllar noto'g'ri joyga tushgan bo'lishi mumkin. Repozitoriy Private ekanini, build.gradle ildizda va .github/workflows/android-apk.yml mavjudligini tekshiring.
+
+MUHIM
+- Ushbu workflow faqat debug APK yaratadi. U Play Store uchun imzolangan release APK emas.
+- GitHub Actions public repozitoriylar uchun bepul standard runner beradi; private repozitoriyda hisob rejasidagi bepul daqiqalar limiti amal qilishi mumkin. Ishni boshlashdan oldin Actions billing/usage bo'limini tekshiring.
+- Workflow har ishga tushganda Gradle va Android SDK'ni serverga o'rnatib, APK'ni 7 kunlik artifact sifatida saqlaydi.
+- Loyiha hozirgi Windows 7 kompyuterining o'zida emas, GitHub serverida yig'iladi.
